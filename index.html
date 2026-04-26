@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Франшиза кофейни «Пэнка»</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+--brown-dark:#2c1b18;
+--brown:#5a3e36;
+--latte:#d9b08c;
+--cream:#f8f3ef;
+--accent:#c97b63;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+font-family:'Montserrat',sans-serif;
+background:var(--cream);
+color:#333;
+line-height:1.7;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(44,27,24,0.75),rgba(44,27,24,0.75)),
+url("https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1600&q=80")
+center/cover no-repeat;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero h1{
+font-family:'Playfair Display',serif;
+font-size:60px;
+margin-bottom:20px;
+letter-spacing:1px;
+}
+
+.hero p{
+max-width:750px;
+font-size:18px;
+opacity:0.95;
+margin-bottom:35px;
+}
+
+.btn{
+padding:14px 32px;
+border-radius:40px;
+text-decoration:none;
+font-weight:500;
+transition:0.3s ease;
+margin:10px;
+display:inline-block;
+}
+
+.btn-main{
+background:var(--latte);
+color:var(--brown-dark);
+}
+
+.btn-main:hover{
+background:white;
+}
+
+.btn-outline{
+border:2px solid white;
+color:white;
+}
+
+.btn-outline:hover{
+background:rgba(255,255,255,0.2);
+}
+
+/* SECTIONS */
+
+section{
+padding:90px 20px;
+max-width:1100px;
+margin:auto;
+}
+
+h2{
+font-family:'Playfair Display',serif;
+font-size:36px;
+margin-bottom:25px;
+color:var(--brown-dark);
+}
+
+.card{
+background:white;
+padding:35px;
+border-radius:15px;
+box-shadow:0 15px 35px rgba(0,0,0,0.08);
+margin-bottom:30px;
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+/* Footer */
+
+footer{
+background:var(--brown-dark);
+color:white;
+text-align:center;
+padding:50px 20px;
+font-size:14px;
+}
+
+.disclaimer{
+margin-top:20px;
+font-size:13px;
+opacity:0.8;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+.hero h1{font-size:40px;}
+}
+
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+
+<section class="hero">
+<h1>Франшиза кофейни «Пэнка»</h1>
+<p>
+Городская кофейня нового формата: авторские напитки, тёплая атмосфера,
+единые стандарты качества и прозрачная бизнес-модель по договору коммерческой концессии.
+</p>
+
+<a href="#concept" class="btn btn-main">Концепция кофейни</a>
+
+<a href="dogovor-franchayzinga.pdf" class="btn btn-outline" target="_blank">
+📄 Открыть договор франчайзинга
+</a>
+
+</section>
+
+<!-- CONCEPT -->
+
+<section id="concept">
+<h2>Концепт кофейни</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>☕ Атмосфера</h3>
+<p>
+Тёплый интерьер в оттенках кофе и карамели, мягкий свет,
+натуральные материалы и ощущение «третьего места» —
+между домом и работой.
+</p>
+</div>
+
+<div class="card">
+<h3>🌿 Философия</h3>
+<p>
+Качество зерна, прозрачность поставок,
+стандартизация рецептур и стабильный вкус
+в каждой точке сети.
+</p>
+</div>
+
+<div class="card">
+<h3>📍 Формат</h3>
+<p>
+Небольшие уютные кофейни формата street-retail
+с высокой проходимостью и понятной экономикой.
+</p>
+</div>
+
+</div>
+</section>
+
+<!-- FRANCHISE -->
+
+<section>
+<h2>Условия франшизы</h2>
+
+<div class="card">
+<p><strong>Правовая форма:</strong> договор коммерческой концессии.</p>
+<p><strong>Паушальный взнос:</strong> после государственной регистрации договора.</p>
+<p><strong>Роялти:</strong> 5% от ежемесячной выручки.</p>
+<p><strong>Срок:</strong> 3 года.</p>
+<p><strong>Территория:</strong> Москва и Московская область.</p>
+<p>
+Франчайзи получает право использования товарного знака,
+ноу‑хау, стандартов работы, маркетинговой поддержки и обучения персонала.
+</p>
+</div>
+</section>
+
+<!-- LEGAL -->
+
+<section>
+<h2>Правовая основа договора</h2>
+
+<div class="card">
+<ul>
+<li>ГК РФ, глава 54 (ст. 1027–1040)</li>
+<li>Ст. 1225 ГК РФ — объекты интеллектуальных прав</li>
+<li>Ст. 1465–1472 ГК РФ — ноу-хау</li>
+<li>Ст. 1477–1490 ГК РФ — товарные знаки</li>
+<li>ФЗ №98 «О коммерческой тайне»</li>
+<li>ФЗ №135 «О защите конкуренции»</li>
+<li>НК РФ — налогообложение роялти</li>
+</ul>
+<p>Договор подлежит государственной регистрации.</p>
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section>
+<h2>Правообладатель</h2>
+
+<div class="card">
+<p><strong>ООО «Пэнка»</strong></p>
+<p>ОГРН: 1227700770439</p>
+<p>ИНН: 7733396821</p>
+<p>Генеральный директор: Ханеданян Каринэ Аваговна</p>
+<p>г. Москва</p>
+
+<p class="disclaimer">
+Информация размещена в рамках учебного проекта и не является публичной офертой
+(ст. 437 ГК РФ). Итоговые условия определяются договором коммерческой концессии.
+</p>
+</div>
+</section>
+
+<footer>
+© 2026 ООО «Пэнка» | Учебный проект
+</footer>
+
+</body>
+</html>
